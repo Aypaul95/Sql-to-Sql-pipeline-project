@@ -30,7 +30,7 @@ sql-to-sql-pipeline/
 ├── raw_tables.sql     ← Creates raw_employees + inserts dirty data
 ├── transform.sql      ← Cleans data, applies transformations
 ├── analytics.sql      ← Business reporting queries
-├── run_pipeline.py    ← Automates full pipeline
+├── pipeline.py    ← Automates full pipeline
 └── README.md          ← Project documentation
 
 Data Quality Issues
